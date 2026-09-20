@@ -17,7 +17,7 @@ html { scroll-padding-top: calc(92px + var(--promo-h, 0px)); }
 body.promo-active .me-hero { padding-top: calc(130px + var(--promo-h, 38px)); }
 .me-hero-top { display: grid; grid-template-columns: 1.3fr .8fr; align-items: center; gap: 60px; }
 body:not(.promo-active) .me-hero-top { grid-template-columns: 1fr; }
-.me-hero h1 { max-width: 680px; font-size: clamp(2.5rem, 5.6vw, 4.5rem); }
+.me-hero h1 { max-width: 680px; font-size: clamp(1.75rem, 8.1vw, 4rem); }
 .me-hero .lead { max-width: 690px; }
 .me-hero .hero-badges { margin-bottom: 0; }
 .me-launch { border: 1px solid var(--border-strong); border-radius: 18px; padding: 28px; background: var(--card); }
