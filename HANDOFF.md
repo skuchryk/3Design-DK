@@ -107,3 +107,11 @@ show up end-to-end (details in README → *Analytics & purchase tracking*):
 - Custom domain (see README → Custom domain).
 - Replace the animated SVG plugin mock with real screenshots/GIFs from the plugin.
 - Polish/Polish-language version of the copy.
+
+
+## 2026-09-20 — MultiExporter
+
+Added the second product page, original screenshot gallery and automatic launch countdown.
+See the new MultiExporter section in README.md for offer dates, checkout setup and files.
+Pricing: Individual $29, Team $99, Studio $249; the 50% launch offer gives $14.50 / $49.50 / $124.50. Gumroad variant additions are $0 / $70 / $220 on the $29 base price.
+These local changes are not yet published.

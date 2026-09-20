@@ -1,6 +1,6 @@
-# HotspotUV — product website
+# 3Design DK — 3ds Max plugin websites
 
-Marketing site for **HotspotUV**, a smart hotspot & trim UV mapping plugin for
+Marketing site for **HotspotUV** and **MultiExporter**, plugins for
 Autodesk 3ds Max, created by **3Design DK**.
 
 - **Live site:** https://3designdk.com (the old `https://skuchryk.github.io/3Design-DK/`
@@ -112,14 +112,12 @@ figure lives in `index.html`:
 The plain nav / pricing buttons that just say "Get HotspotUV" have no number.
 
 ### Run a promotion
-The promo bar markup in `index.html` is commented out between offers; `PROMO_END`
-in `js/main.js` holds the first day WITHOUT the offer. To run one: uncomment the
-bar, set the date, and mark any supporting lines with `data-promo` so they vanish
-together with the bar when it expires. **The tier prices and button labels are
-plain HTML and do NOT revert on their own** — discounted figures have to be put in
-and taken out by hand (this bit us on Aug 12, 2026: the bar expired on schedule
-while the cards still advertised the promo price).
-
+The MultiExporter launch offer is defined in `js/promotions.js`. It controls the
+banner, countdown, all displayed MultiExporter prices and purchase-click values.
+It ends at `2026-10-21T00:00:00+02:00` (after October 20 in Poland), then the page
+returns to $29 / $99 / $249 automatically, including in tabs already open. HotspotUV prices
+are independent. Configure the matching offer and expiry in Gumroad separately.
+See the MultiExporter section below for details and tests.
 ### Change the "Buy" link
 All four buttons link to the Gumroad product page. To change the destination,
 find-and-replace this URL across `index.html`:
@@ -347,3 +345,50 @@ managed in Cloudflare instead.)
 - **Custom domain / Cloudflare:** the site moved to `3designdk.com` behind Cloudflare
   (see *Custom domain*). Contact is `contact@3designdk.com`, shown as copyable text
   and linked with a `?subject=HotspotUV` prefill.
+
+
+## MultiExporter added — 20 September 2026
+
+`multiexporter.html` is the second product page. HotspotUV retains its existing URL,
+content and pricing. Shared navigation and a new home-page section link both products.
+`css/products.css` adds responsive product layouts using the existing theme. Original
+author screenshots are in `assets/multiexporter/`; click-to-zoom is keyboard accessible.
+
+### Launch promotion
+
+`js/promotions.js` is the source of truth for MultiExporter's website promotion:
+regular **$29 / $99 / $249 USD** (Individual / Team / Studio),
+launch **$14.50 / $49.50 / $124.50 USD**, from 20 September through **20 October 2026,
+23:59:59 CEST (Poland)**. The first instant without the offer is
+`2026-10-21T00:00:00+02:00`, independent of the visitor's timezone. The timer refreshes
+while a page is open and on return to a background tab. After expiry the banner,
+countdown, crossed-out prices and discount copy disappear; visible prices and click
+analytics return to the regular price for each tier. The no-JavaScript fallback
+also shows regular prices. Generic product buttons show the Individual starting price.
+
+The Gumroad URL stays `https://3designdk.gumroad.com/l/multiexporter`: the owner has
+chosen an automatically applied discount, with no coupon code in the link. **Gumroad
+must have its matching 50% offer and expiry configured separately**; website JavaScript
+does not control checkout prices. Do not use the old PROMO_END instructions above:
+that obsolete HotspotUV banner logic has been removed. HotspotUV remains $30/$99/$249.
+
+Shared `main.js` now attributes purchase clicks to the correct product and displayed
+price, instead of hard-coding HotspotUV/$15. New CSS/JS cache stamps are `20260920d`.
+No build step is required. Local preview and deploy work as before. No automatic
+deployment was performed as part of the website edits.
+
+Validation: `node --test tests/promotions.test.cjs` (8 pricing and boundary tests). Browser checks passed at 320, 390, 768, 1024 and 1440 px, including live expiry, gallery keyboard navigation, correct product prices and the no-JavaScript fallback.
+
+
+### Team and Studio licenses
+
+Owner-confirmed prices: Individual $29, Team $99, Studio $249. Activation limits
+match HotspotUV: 2 / 5 / unlimited. `data-me-price` and `data-license-tier` select
+the correct tier in `js/promotions.js`; expiry restores each price separately.
+Analytics include `item_variant` and the current tier price.
+
+Gumroad configuration is documented in `MULTIEXPORTER_GUMROAD_TIERS_PL.md`.
+The website currently links to the common product URL, just like HotspotUV.
+Verified variant-specific links can replace those URLs later; the promotion
+script preserves them. The browser panel is not connected to the seller account,
+so these edits do not create or verify the Gumroad variants themselves.

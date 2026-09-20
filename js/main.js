@@ -1,4 +1,4 @@
-// HotspotUV site: nav, mobile menu, scroll reveal
+// 3Design DK products: navigation, gallery and consent-aware analytics
 
 (function () {
   "use strict";
@@ -22,6 +22,12 @@
     if (e.target.tagName === "A") {
       links.classList.remove("open");
       toggle.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && links.classList.contains("open")) {
+      links.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); toggle.focus();
     }
   });
 
@@ -82,20 +88,25 @@
     if (decline) decline.addEventListener("click", function () { setConsent("denied"); });
   }
 
-  // Track clicks on the "Get HotspotUV" (Gumroad) buttons in GA4.
+  // Track each product and the price currently shown, including launch discounts.
   // Fires a custom `purchase_click` event; GA respects Consent Mode, so it is
   // only sent for visitors who accepted analytics. gtag uses sendBeacon, so the
   // event survives the navigation to Gumroad.
   document.querySelectorAll('a[href*="gumroad.com"]').forEach(function (link) {
     link.addEventListener("click", function () {
       if (typeof window.gtag !== "function") return;
+      var product = link.dataset.product || "hotspotuv";
+      var tier = link.closest(".tier-card");
+      var price = tier && tier.querySelector(".tier-price");
+      var value = Number(link.dataset.price || (price && price.textContent.replace(/[^0-9.]/g, "")) || 30);
       var section = link.closest("section, header");
       var location = (section && section.id) || link.id || "unknown";
       window.gtag("event", "purchase_click", {
         link_location: location,
-        item_id: "hotspotuv",
+        item_id: product,
+        item_variant: link.dataset.licenseTier || (tier && tier.querySelector(".tier-name").textContent.trim().toLowerCase()) || "individual",
         currency: "USD",
-        value: 15
+        value: value
       });
     });
   });
@@ -106,16 +117,20 @@
     var lbImg = document.getElementById("lightboxImg");
     var lbClose = document.getElementById("lightboxClose");
 
+    var previousFocus;
     function openLightbox(src, alt) {
+      previousFocus = document.activeElement;
       lbImg.src = src;
       lbImg.alt = alt || "";
       lightbox.hidden = false;
+      if (lbClose) lbClose.focus();
       document.body.style.overflow = "hidden";
     }
     function closeLightbox() {
       lightbox.hidden = true;
       lbImg.src = "";
       document.body.style.overflow = "";
+      if (previousFocus) previousFocus.focus();
     }
 
     document.querySelectorAll(".control-shot").forEach(function (btn) {
@@ -127,46 +142,9 @@
     lightbox.addEventListener("click", closeLightbox);
     if (lbClose) lbClose.addEventListener("click", closeLightbox);
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && !lightbox.hidden) closeLightbox();
-    });
-  }
-
-  // Promo machinery: bar + [data-promo] lines, auto-hidden once the offer ends.
-  // PROMO_END is the first day WITHOUT the offer (client-local time), so both
-  // disappear on their own, with no redeploy.
-  // Currently parked: the launch offer ended Aug 11, 2026 and the bar markup in
-  // index.html is commented out. Re-arm the bar and this date together.
-  var PROMO_END = new Date(2026, 7, 12);
-  var promoNow = new Date();
-  if (promoNow < PROMO_END) {
-    document.body.classList.add("promo-active");
-    var promoDays = document.getElementById("promoDays");
-    if (promoDays) {
-      var daysLeft = Math.ceil((PROMO_END - promoNow) / 86400000);
-      promoDays.textContent =
-        daysLeft <= 1 ? "last day!" : "ends in " + daysLeft + " days";
-    }
-    // The bar can wrap to two lines on narrow screens, so measure it and let
-    // the CSS offset the fixed nav / hero padding by the real height.
-    var promoBar = document.getElementById("promoBar");
-    function setPromoHeight() {
-      if (promoBar) {
-        document.documentElement.style.setProperty(
-          "--promo-h",
-          promoBar.offsetHeight + "px"
-        );
-      }
-    }
-    setPromoHeight();
-    window.addEventListener("resize", setPromoHeight);
-    window.addEventListener("load", setPromoHeight);
-    // Webfont load can re-wrap the bar without a resize event
-    if (promoBar && "ResizeObserver" in window) {
-      new ResizeObserver(setPromoHeight).observe(promoBar);
-    }
-  } else {
-    document.querySelectorAll("[data-promo]").forEach(function (el) {
-      el.style.display = "none";
+      if (lightbox.hidden) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "Tab") { e.preventDefault(); if (lbClose) lbClose.focus(); }
     });
   }
 

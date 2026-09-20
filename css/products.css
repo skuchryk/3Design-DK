@@ -1,0 +1,115 @@
+/* Shared product navigation and MultiExporter. Existing HotspotUV theme retained. */
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.skip-link { position: fixed; top: -100px; left: 16px; z-index: 200; background: var(--text); color: var(--bg); padding: 12px 20px; }
+.skip-link:focus { top: 12px; }
+.nav-links { gap: 22px; }
+.nav-links a[aria-current="page"] { color: var(--text); text-decoration: underline; text-underline-offset: 7px; }
+.brand { flex-shrink: 0; }
+.me-promo-bar { background: #e4e9f2; color: #0b1030; gap: 10px; font-size: .78rem; letter-spacing: .015em; }
+.me-promo-bar:hover { background: #fff; }
+html { scroll-padding-top: calc(92px + var(--promo-h, 0px)); }
+.me-product-label { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; }
+.me-product-label img { width: 58px; height: 58px; border-radius: 50%; }
+.me-product-label span { font-size: 1.2rem; font-weight: 700; }
+.me-hero .hero-inner { grid-template-columns: 1fr; gap: 42px; }
+.me-hero { padding-top: 130px; padding-bottom: 60px; }
+body.promo-active .me-hero { padding-top: calc(130px + var(--promo-h, 38px)); }
+.me-hero-top { display: grid; grid-template-columns: 1.3fr .8fr; align-items: center; gap: 60px; }
+body:not(.promo-active) .me-hero-top { grid-template-columns: 1fr; }
+.me-hero h1 { max-width: 680px; font-size: clamp(2.5rem, 5.6vw, 4.5rem); }
+.me-hero .lead { max-width: 690px; }
+.me-hero .hero-badges { margin-bottom: 0; }
+.me-launch { border: 1px solid var(--border-strong); border-radius: 18px; padding: 28px; background: var(--card); }
+.me-launch h2 { font-size: 1.08rem; line-height: 1.55; letter-spacing: .035em; }
+.me-launch > p { font-size: .85rem; margin-top: 16px; }
+.me-countdown { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 22px 0; }
+.me-countdown div { text-align: center; background: var(--bg); padding: 12px 4px; border-radius: 8px; }
+.me-countdown strong { display: block; font: 600 1.75rem var(--mono); font-variant-numeric: tabular-nums; }
+.me-countdown small { color: var(--muted); font-size: .72rem; }
+.me-launch-price { color: var(--text); font-size: 2rem; font-weight: 700; }
+.me-launch-price del { color: var(--muted); font-size: 1.1rem; margin-right: 10px; }
+.me-launch-price small { font-size: .8rem; font-weight: 400; color: var(--muted); }
+.me-hero-shot { margin: 0; }
+.me-shot { display: block; width: 100%; padding: 0; border: 1px solid var(--border-strong); border-radius: 10px; background: #242424; cursor: zoom-in; overflow: hidden; }
+.me-shot img { display: block; width: 100%; height: auto; }
+.me-hero-shot .me-shot { box-shadow: 0 26px 65px #0005; }
+.me-hero-shot figcaption, .me-shot-caption { margin-top: 12px; text-align: center; font-size: .8rem; color: var(--muted); }
+.me-features .card-icon { font-family: var(--mono); font-size: .85rem; }
+.me-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.me-gallery figure { margin: 0; min-width: 0; }
+.me-gallery figcaption { padding-top: 18px; }
+.me-gallery h3 { margin-bottom: 8px; }
+.me-gallery p { font-size: .92rem; }
+.me-presets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 38px; }
+.me-presets figure { margin: 0; min-width: 0; }
+.me-presets figcaption { font-size: .85rem; text-align: center; margin-top: 12px; color: var(--muted); }
+.me-format-list { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin: 26px 0 0; list-style: none; }
+.me-format-list li { border: 1px solid var(--border-strong); border-radius: 8px; padding: 7px 16px; font: 500 .9rem var(--mono); }
+.me-note { margin: 30px auto 0; max-width: 820px; font-size: .9rem; text-align: center; }
+.me-note a, .me-install a, .me-faq a { text-decoration: underline; text-underline-offset: 3px; }
+.me-steps { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+.me-step-number { color: var(--muted); font: 500 .9rem var(--mono); margin-bottom: 18px; display: block; }
+.me-steps h3 { margin-bottom: 12px; }
+.me-install { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+.me-install h2 { margin-bottom: 25px; }
+.me-install ol, .me-install ul { padding-left: 20px; color: var(--muted); }
+.me-install li + li { margin-top: 14px; }
+.me-install p { margin-top: 20px; font-size: .9rem; }
+.me-price-card .pricing-main { gap: 12px; }
+.me-price-card .price { flex-wrap: wrap; }
+.me-price-card .price-amount { font-size: 3.5rem; }
+.me-price-card .pricing-list { gap: 18px; }
+.me-faq { max-width: 820px; margin: auto; }
+.me-faq details { border-bottom: 1px solid var(--border-strong); padding: 20px 0; }
+.me-faq summary { cursor: pointer; font-weight: 600; font-size: 1.05rem; }
+.me-faq details p { padding-top: 14px; }
+.me-cross-sell { display: grid; grid-template-columns: 1fr 1fr; gap: 54px; align-items: center; }
+.me-cross-sell h2 { margin-bottom: 20px; }
+.me-cross-sell .hero-actions { margin-top: 26px; }
+.me-cross-sell img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--border-strong); }
+.me-cross-sell .me-price-line { margin-top: 18px; color: var(--text); font-weight: 600; }
+.me-cross-sell .me-price-line del { color: var(--muted); margin-right: 8px; }
+.me-cross-sell .me-price-line small { display: block; font-size: .8rem; color: var(--muted); font-weight: 400; margin-top: 4px; }
+.me-family-nav { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 26px; }
+.me-family-nav a { border: 1px solid var(--border-strong); border-radius: 30px; padding: 6px 14px; color: var(--muted); font-size: .85rem; }
+.me-family-nav a[aria-current="page"] { color: var(--text); background: var(--accent-soft); }
+.me-page .reveal { opacity: 1; transform: none; }
+.lightbox { z-index: 150; padding: 48px 20px; }
+.lightbox img { width: auto; max-width: calc(100vw - 40px); max-height: calc(100dvh - 96px); object-fit: contain; }
+@media (max-width: 1050px) {
+ .nav-links { position: fixed; top: 68px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--bg-soft); border-bottom: 1px solid var(--border); padding: 8px 0; display: none; max-height: calc(100dvh - 68px - var(--promo-h, 0px)); overflow-y: auto; }
+ .nav-links.open { display: flex; }
+ .nav-links a { padding: 12px 24px; }
+ .nav-toggle { display: flex; }
+ .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+ .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+ .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+ .me-hero-top { grid-template-columns: 1fr; gap: 28px; }
+ .me-launch { max-width: 560px; }
+ .me-presets { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+ .me-cross-sell, .me-gallery, .me-install, .me-steps { grid-template-columns: 1fr; gap: 32px; }
+ .me-features { grid-template-columns: 1fr; }
+ .me-promo-bar { font-size: .7rem; gap: 4px 10px; }
+ .me-promo-bar strong { max-width: 260px; }
+ .me-launch { padding: 22px; }
+ .me-hero .hero-actions .btn { white-space: normal; }
+ .me-presets { gap: 12px; }
+ .me-page .footer-inner { gap: 30px; }
+}
+
+/* MultiExporter license tiers share HotspotUV's pricing layout. */
+.me-tier-grid .tier-card { gap: 15px; }
+.me-tier-grid .tier-price { display: flex; justify-content: center; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.me-tier-grid .tier-was { margin-right: 0; }
+.me-tier-grid .price-note { margin: 0; }
+.me-tier-grid .tier-desc { margin: 6px 0 12px; }
+.me-tier-grid .btn { padding: 12px 18px; }
+.me-tier-inclusions { max-width: 980px; margin: 38px auto 0; border-top: 1px solid var(--border); padding-top: 28px; }
+.me-tier-inclusions h3, .me-tier-inclusions > p { text-align: center; }
+.me-tier-inclusions .pricing-list { display: grid; grid-template-columns: 1fr 1fr; padding: 24px 0; }
+.me-tier-inclusions > p { font-size: .9rem; }
+.me-tier-inclusions a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 720px) { .me-tier-inclusions .pricing-list { grid-template-columns: 1fr; } }

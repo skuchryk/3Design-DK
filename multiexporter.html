@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google tag (gtag.js) with Consent Mode v2 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P0LGVQESN5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Default: everything denied until the visitor accepts (GDPR)
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-P0LGVQESN5');
+    // Re-apply a previously saved acceptance so returning visitors are counted
+    try {
+      if (localStorage.getItem('cookie-consent') === 'granted') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
+  </script>
+
+  <title>MultiExporter for 3ds Max | Batch FBX, OBJ, glTF &amp; MAX — 3Design DK</title>
+  <meta name="description" content="Batch export FBX, OBJ, glTF/GLB and MAX from 3ds Max. Per-model folders, reusable presets, existing LOD recognition and bundled glTF components. By 3Design DK.">
+  <link rel="canonical" href="https://3designdk.com/multiexporter.html">
+  <meta property="og:title" content="MultiExporter — Batch export for 3ds Max">
+  <meta property="og:description" content="Set up your assets once. Export them again. FBX, OBJ, glTF/GLB and MAX with per-model folders and reusable presets.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://3designdk.com/multiexporter.html">
+  <meta property="og:image" content="https://3designdk.com/assets/multiexporter/models-lods.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MultiExporter",
+  "description": "Batch FBX, OBJ, glTF/GLB and MAX export for Autodesk 3ds Max with per-model folders and reusable presets.",
+  "url": "https://3designdk.com/multiexporter.html",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Windows",
+  "softwareRequirements": "Autodesk 3ds Max; export workflows tested in 2024, 2026 and 2027.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "3Design DK",
+    "url": "https://3designdk.com/"
+  },
+  "image": "https://3designdk.com/assets/multiexporter/models-lods.png"
+}
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="alternate icon" href="assets/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20260920d">
+  <link rel="stylesheet" href="css/products.css?v=20260920d">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+  <a href="#pricing" class="promo-bar me-promo-bar" id="promoBar" data-me-promo hidden>
+    <strong>EARLY ACCESS PRICE – 50% OFF UNTIL OCTOBER 20</strong>
+    <span>MultiExporter · <span data-me-days></span></span><span class="promo-cta">Explore the plugin →</span>
+  </a>
+<header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="3Design DK home">
+        <svg class="brand-mark" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="50" cy="50" r="46" stroke-width="3.5"/>
+          <g transform="translate(50 50) scale(0.72) translate(-50 -68)" stroke-width="5.5">
+            <path d="M28 104 L48 54"/>
+            <path d="M72 104 L52 54"/>
+            <path d="M28 104 L41 104"/>
+            <path d="M59 104 L72 104"/>
+            <path d="M40 76 L50 56"/>
+            <path d="M60 76 L50 56"/>
+            <path d="M46 30 L46 100"/>
+            <path d="M50 24 L50 110"/>
+            <path d="M54 30 L54 100"/>
+          </g>
+        </svg>
+        <span class="brand-name">3Design DK</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html">HotspotUV</a>
+        <a href="multiexporter.html" aria-current="page">MultiExporter</a>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="https://3designdk.gumroad.com/l/multiexporter" class="btn btn-primary btn-sm" data-product="multiexporter" data-price="29">Get MultiExporter</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+<main id="main" class="me-page">
+  <section class="hero me-hero" id="hero">
+    <div class="hero-glow" aria-hidden="true"></div><div class="hero-grid" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="me-hero-top">
+        <div>
+          <nav class="me-family-nav" aria-label="3Design DK plugins"><a href="index.html">HotspotUV</a><a href="multiexporter.html" aria-current="page">MultiExporter</a></nav>
+          <div class="me-product-label"><img src="assets/multiexporter/thumbnail.png" width="58" height="58" alt=""><span>MultiExporter</span></div>
+          <p class="eyebrow">Batch export for Autodesk 3ds Max</p>
+          <h1>Set up once.<br><span class="gradient-text">Export again.</span></h1>
+          <p class="lead">Turn hierarchies or layers into a clear list of assets. Assign folders and reusable presets, then export the models you need to FBX, OBJ, glTF/GLB or MAX.</p>
+          <div class="hero-actions"><a class="btn btn-primary btn-lg" href="https://3designdk.gumroad.com/l/multiexporter" data-product="multiexporter" data-price="29">Get MultiExporter — from <span data-me-price>$29</span></a><a class="btn btn-ghost btn-lg" href="#screenshots">Explore the interface</a></div>
+          <ul class="hero-badges"><li>Bundled glTF components</li><li>Settings saved in your scene</li><li>Windows · 3ds Max</li></ul>
+        </div>
+        <aside class="me-launch" data-me-promo hidden aria-label="MultiExporter launch promotion">
+          <h2>EARLY ACCESS PRICE – 50% OFF UNTIL OCTOBER 20</h2>
+          <div class="me-countdown" role="timer" aria-label="Time remaining in the launch offer">
+            <div><strong data-countdown="days">00</strong><small>days</small></div><div><strong data-countdown="hours">00</strong><small>hours</small></div><div><strong data-countdown="minutes">00</strong><small>minutes</small></div><div><strong data-countdown="seconds">00</strong><small>seconds</small></div>
+          </div>
+          <div class="me-launch-price"><del>$29</del><span data-me-price>$29</span> <small>USD · Individual</small></div>
+          <p>50% off all three licenses, applied automatically on Gumroad. Ends <time datetime="2026-10-20T23:59:59+02:00">October 20, 2026 at 23:59 CEST</time> (Poland).</p>
+        </aside>
+      </div>
+      <figure class="me-hero-shot">
+        <button type="button" class="control-shot me-shot" aria-label="Enlarge MultiExporter model list"><img src="assets/multiexporter/models-lods.png" width="1308" height="702" fetchpriority="high" alt="MultiExporter showing sixteen models, Lighthouse LOD0, LOD1 and LOD2, and per-model export folders and presets."></button>
+        <figcaption>Real interface captured in 3ds Max 2027. Click any screenshot to explore it at full size.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <div class="strip"><div class="container strip-inner"><div class="stat"><strong>4 formats</strong><span>FBX · OBJ · glTF/GLB · MAX</span></div><div class="stat"><strong>Per-model setup</strong><span>Folders, presets and transforms</span></div><div class="stat"><strong>Existing LODs</strong><span>Recognized and exported separately</span></div><div class="stat"><strong>Repeatable exports</strong><span>Assignments stored in your scene</span></div></div></div>
+  <section class="section section-alt" id="features"><div class="container">
+    <div class="section-head"><p class="eyebrow">From scene to deliverables</p><h2>Less repeated setup.<br>More control over each asset.</h2><p class="section-lead">Built for asset libraries, game environments and scenes with many separate models.</p></div>
+    <div class="feature-grid me-features">
+      <article class="card"><div class="card-icon" aria-hidden="true">01</div><h3>Batch export, your way</h3><p>Export selected models, checked models or everything currently listed. Each asset gets its own output file.</p></article>
+      <article class="card"><div class="card-icon" aria-hidden="true">02</div><h3>Folders and presets per model</h3><p>Give every asset its own destination and settings. Change one model or several selected models together.</p></article>
+      <article class="card"><div class="card-icon" aria-hidden="true">03</div><h3>Hierarchy or layers</h3><p>Use a root object and its children, or organize an asset on a layer. Each mode keeps its own export assignments.</p></article>
+      <article class="card"><div class="card-icon" aria-hidden="true">04</div><h3>Recognize your LODs</h3><p>Group names such as Building_LOD0 and Building_LOD1 under one model, then export each level separately. LOD meshes are recognized, not generated.</p></article>
+      <article class="card"><div class="card-icon" aria-hidden="true">05</div><h3>Keep the transforms you need</h3><p>Choose which root position, rotation and scale to keep. Export temporarily stages the objects, then restores their scene state.</p></article>
+      <article class="card"><div class="card-icon" aria-hidden="true">06</div><h3>Check before you export</h3><p>Catch missing folders, missing presets and conflicting output paths before writing a batch. Inspect warnings directly from the model list.</p></article>
+    </div>
+  </div></section>
+  <section class="section" id="how-it-works"><div class="container">
+    <div class="section-head"><p class="eyebrow">The workflow</p><h2>Three steps. Ready for the next revision.</h2></div>
+    <ol class="me-steps"><li><span class="me-step-number">01 / ORGANIZE</span><h3>Choose your assets</h3><p>Switch between hierarchy and layer grouping. Filter the list and inspect the models and existing LOD levels.</p></li><li><span class="me-step-number">02 / CONFIGURE</span><h3>Set folders and presets</h3><p>Assign an output folder, choose a format preset and decide which transforms to keep. Save the scene to retain the assignments.</p></li><li><span class="me-step-number">03 / EXPORT</span><h3>Write the files you need</h3><p>Export selected, checked or all listed models. Return to the same scene after an edit and reuse the setup.</p></li></ol>
+  </div></section>
+  <section class="section section-alt" id="screenshots"><div class="container">
+    <div class="section-head"><p class="eyebrow">Inside MultiExporter</p><h2>Your asset list. Your export settings.</h2><p class="section-lead">Explore real screenshots of the working plugin.</p></div>
+    <div class="me-gallery">
+      <figure><button class="control-shot me-shot" type="button" aria-label="Enlarge hierarchy and LOD screenshot"><img src="assets/multiexporter/models-lods.png" width="1308" height="702" loading="lazy" alt="Lighthouse expanded into three named LOD levels in the hierarchy list."></button><figcaption><h3>Models and existing LODs</h3><p>See the output filenames for each level alongside the model's folder, preset and transform policy.</p></figcaption></figure>
+      <figure><button class="control-shot me-shot" type="button" aria-label="Enlarge layer grouping screenshot"><img src="assets/multiexporter/layers.png" width="1308" height="702" loading="lazy" alt="Layers mode with SM_Pier and SM_Playground, including LOD0 and LOD1."></button><figcaption><h3>Group assets by layer</h3><p>Use layer-based organization when it fits your scene. Switching modes preserves the other mode's assignments.</p></figcaption></figure>
+      <figure><button class="control-shot me-shot" type="button" aria-label="Enlarge preset assignment screenshot"><img src="assets/multiexporter/preset-selection.png" width="1308" height="702" loading="lazy" alt="Preset selector showing Generic, Unreal Engine, Unity, OBJ, glTF and MAX presets."></button><figcaption><h3>Assign a matching preset</h3><p>Pick reusable export settings for each model. Keep multiple formats and destinations in one scene.</p></figcaption></figure>
+      <figure><button class="control-shot me-shot" type="button" aria-label="Enlarge batch actions screenshot"><img src="assets/multiexporter/batch-actions.png" width="1308" height="702" loading="lazy" alt="Four models selected with the context menu showing Export Selected, Validate and Copy Settings."></button><figcaption><h3>Work on a batch together</h3><p>Export or validate a selection, check rows and copy settings through the model list's context menu.</p></figcaption></figure>
+    </div>
+    <div class="section-head" style="margin-top:72px;margin-bottom:28px"><h2>Reusable presets for four formats</h2><p class="section-lead">Start with a preset, adjust the export options and share presets with your team.</p></div>
+    <div class="me-presets">
+      <figure><button class="control-shot me-shot" type="button" aria-label="Enlarge FBX export preset"><img src="assets/multiexporter/preset-fbx.png" width="762" height="672" loading="lazy" alt="FBX preset with version, up-axis, unit conversion and mesh export options."></button><figcaption>FBX · exchange assets</figcaption></figure>
+      <figure><button class="control-shot me-shot" type="button" aria-label="Enlarge OBJ export preset"><img src="assets/multiexporter/preset-obj.png" width="762" height="672" loading="lazy" alt="OBJ preset with face type, scale, normals, texture coordinates and materials."></button><figcaption>OBJ · geometry and MTL</figcaption></figure>
+      <figure><button class="control-shot me-shot" type="button" aria-label="Enlarge glTF export preset"><img src="assets/multiexporter/preset-gltf.png" width="762" height="672" loading="lazy" alt="glTF preset showing file type, unit conversion, animation and transform options; tangents are disabled."></button><figcaption>glTF / GLB · bundled exporter</figcaption></figure>
+      <figure><button class="control-shot me-shot" type="button" aria-label="Enlarge MAX export preset"><img src="assets/multiexporter/preset-max.png" width="762" height="672" loading="lazy" alt="MAX scene preset with save version, kept transforms and LOD naming."></button><figcaption>MAX · native scenes</figcaption></figure>
+    </div>
+    <p class="me-note">glTF uses the included Khronos importer/exporter. No separate installation is required. Material support depends on the format; renderer-specific shaders and procedural maps may need conversion or baking. glTF tangent export is currently disabled.</p>
+  </div></section>
+  <section class="section" id="import"><div class="container narrow">
+    <div class="section-head"><p class="eyebrow">Bring assets back in</p><h2>Batch import and keep a practical round trip.</h2><p class="section-lead">Import FBX, OBJ, glTF/GLB and MAX files as new models. Preview model and LOD names, skip combinations already in the scene and retain source folders and matching presets for later export.</p><p class="section-lead"><strong>Save your scene first:</strong> import cannot be undone in 3ds Max. It adds new models; it does not replace existing models.</p></div>
+  </div></section>
+  <section class="section section-alt" id="pricing"><div class="container">
+    <div class="section-head"><p class="eyebrow">Get MultiExporter</p><h2>One-time purchase. Three license sizes.</h2><p class="section-sub">The same export features in every license. Choose the activation limit that fits your work.</p></div>
+    <div class="tier-grid me-tier-grid">
+      <article class="tier-card is-featured" data-license-card="individual">
+        <h3 class="tier-name">Individual</h3>
+        <p class="tier-price"><del class="tier-was" data-me-promo hidden>$29</del><span class="tier-current" data-me-price="individual">$29</span></p>
+        <p class="price-note">USD · one-time purchase</p>
+        <p class="tier-desc">For 1 artist. Activate on up to <strong>2 machines</strong> (e.g. desktop + laptop).</p>
+        <a href="https://3designdk.gumroad.com/l/multiexporter" class="btn btn-primary btn-block" data-product="multiexporter" data-license-tier="individual" data-price="29">Get Individual</a>
+      </article>
+      <article class="tier-card" data-license-card="team">
+        <h3 class="tier-name">Team</h3>
+        <p class="tier-price"><del class="tier-was" data-me-promo hidden>$99</del><span class="tier-current" data-me-price="team">$99</span></p>
+        <p class="price-note">USD · one-time purchase</p>
+        <p class="tier-desc">For one team. Activate on up to <strong>5 machines</strong>.</p>
+        <a href="https://3designdk.gumroad.com/l/multiexporter" class="btn btn-ghost btn-block" data-product="multiexporter" data-license-tier="team" data-price="99">Get Team</a>
+      </article>
+      <article class="tier-card" data-license-card="studio">
+        <h3 class="tier-name">Studio</h3>
+        <p class="tier-price"><del class="tier-was" data-me-promo hidden>$249</del><span class="tier-current" data-me-price="studio">$249</span></p>
+        <p class="price-note">USD · one-time purchase</p>
+        <p class="tier-desc">For one studio. <strong>Unlimited activations</strong> within your studio.</p>
+        <a href="https://3designdk.gumroad.com/l/multiexporter" class="btn btn-ghost btn-block" data-product="multiexporter" data-license-tier="studio" data-price="249">Get Studio</a>
+      </article>
+    </div>
+    <p class="price-limit tier-offer" data-me-promo hidden>EARLY ACCESS PRICE – 50% OFF UNTIL OCTOBER 20<br>All three licenses · applied automatically on Gumroad</p>
+    <p class="tier-includes">Prices in USD. Taxes and local currency shown at checkout. Select Individual, Team or Studio on Gumroad.</p>
+    <div class="me-tier-inclusions"><h3>Included in every license</h3><ul class="pricing-list"><li>All FBX, OBJ, glTF/GLB and MAX export features</li><li>Bundled Khronos glTF components</li><li>Reusable and shareable export presets</li><li>Installer and uninstaller</li><li>Offline getting-started guide — press F1</li><li>Direct support from the developer</li></ul><p>Questions about team licensing? <a href="mailto:support@3designdk.com?subject=MultiExporter%20team%20licensing">support@3designdk.com</a></p></div>
+  </div></section>
+  <section class="section" id="requirements"><div class="container me-install">
+    <div><p class="eyebrow">Before you start</p><h2>Requirements</h2><ul><li>Windows with Autodesk 3ds Max.</li><li>Export workflows tested in <strong>3ds Max 2024, 2026 and 2027</strong>.</li><li>Internet access for license activation and periodic verification.</li><li>The interface and included documentation are in English.</li></ul><p>Other Max versions have not been confirmed in this test cycle. Contact support before buying for a different version.</p></div>
+    <div><p class="eyebrow">Getting started</p><h2>Install and activate</h2><ol><li>Download and extract the complete ZIP from Gumroad.</li><li>Close all running copies of 3ds Max and run <code>INSTALL.cmd</code>.</li><li>Restart Max and open <strong>Multi Exporter</strong> from the main menu.</li><li>Enter the license key from your Gumroad receipt. Press <strong>F1</strong> for the guide.</li></ol><p>No separate Khronos download is needed. Updates preserve saved presets and license data.</p></div>
+  </div></section>
+  <section class="section section-alt" id="faq"><div class="container">
+    <div class="section-head"><p class="eyebrow">Questions, answered</p><h2>Before your first export</h2></div>
+    <div class="me-faq">
+      <details><summary>Do I need to install a separate glTF exporter?</summary><p>No. The download includes the Khronos glTF components used by MultiExporter. Install the complete package to export glTF and GLB.</p></details>
+      <details><summary>Does it generate LOD meshes?</summary><p>No. MultiExporter recognizes existing LOD naming, groups the levels and exports them as separate files. Create the LOD geometry before exporting.</p></details>
+      <details><summary>Will every material look identical after export?</summary><p>Material compatibility depends on the format and receiving application. Renderer-specific shaders and procedural textures may need conversion or baking. Keep OBJ/MTL textures and external glTF assets together. glTF tangent export is currently disabled, and Standard material opacity can be lost during glTF conversion. Native MAX files still need their external textures and relevant renderer plugins.</p></details>
+      <details><summary>Where are my export settings saved?</summary><p>Model folder and preset assignments are saved with the MAX scene. Preset definitions are stored separately; export and import them when sharing a setup with another artist.</p></details>
+      <details><summary>Which license should I choose?</summary><p><strong>Individual</strong> is for one artist, with up to 2 machine activations. <strong>Team</strong> is for one team, with up to 5 machine activations. <strong>Studio</strong> covers one studio with unlimited activations. Every tier includes the same export features.</p></details>
+      <details><summary>Can I use one license in multiple Max versions?</summary><p>The activation limit belongs to your license tier, not to each Max version. Activation is shared by Max versions within the same Windows profile, so reopening Max or using another Max version there does not normally consume another activation. Separate Windows profiles or a rebuilt system may need an additional activation. Contact support to move an activation.</p></details>
+      <details><summary>Does the plugin need to stay online?</summary><p>Internet is required for initial activation and periodic Gumroad license checks. Verified licenses are checked when opening the tool after 7 days. If Gumroad cannot be reached, access continues for up to 14 days from the last successful check.</p></details>
+      <details><summary>Can I undo a batch import?</summary><p>Import cannot be undone in 3ds Max. Save your scene first. Import adds new model/LOD combinations and skips existing ones rather than replacing them.</p></details>
+      <details data-me-promo hidden><summary>What happens after the early access promotion?</summary><p>The 50% launch discount ends on October 20, 2026 at 23:59 CEST (Poland). Prices then return to $29 for Individual, $99 for Team and $249 for Studio (USD). The promotion is a purchase discount, not a subscription.</p></details>
+      <details><summary>Where can I get help?</summary><p>Email <a href="mailto:support@3designdk.com?subject=MultiExporter%20support">support@3designdk.com</a> with your Max version, plugin version and a short description. Include a small reproduction scene if possible. Keep full license keys out of public screenshots.</p></details>
+    </div>
+  </div></section>
+  <section class="section" id="more-tools"><div class="container me-cross-sell">
+    <div><p class="eyebrow">Also by 3Design DK</p><h2>Prepare your UVs with HotspotUV.</h2><p>Match UV islands to trim zones by shape and size, keep texel density consistent and prepare assets before export.</p><div class="hero-actions"><a class="btn btn-ghost btn-lg" href="index.html">Explore HotspotUV →</a></div></div>
+    <a href="index.html" aria-label="Explore HotspotUV"><img src="assets/hero_v22.png" loading="lazy" alt="HotspotUV trim sheet mapping interface."></a>
+  </div></section>
+</main>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">3Design DK</span>
+        <p>Created by 3Design DK for artists who value speed, precision and efficiency.</p>
+        <div class="footer-emails">
+          <a class="footer-email" href="mailto:contact@3designdk.com?subject=MultiExporter" title="General enquiries">contact@3designdk.com</a>
+          <a class="footer-email" href="mailto:support@3designdk.com?subject=MultiExporter%20support" title="Help with the plugin">support@3designdk.com</a>
+          <a class="footer-email" href="mailto:partners@3designdk.com" title="Business &amp; partnerships">partners@3designdk.com</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="index.html">HotspotUV</a>
+        <a href="tilecheck.html">TileCheck (free)</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#requirements">Installation</a>
+        <a href="privacy.html">HotspotUV privacy</a>
+        <a href="mailto:contact@3designdk.com?subject=MultiExporter">Contact</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> 3Design DK. All rights reserved. Autodesk and 3ds Max are trademarks of Autodesk, Inc.</p>
+    </div>
+  </footer>
+
+  <!-- ======= LIGHTBOX ======= -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <!-- ======= COOKIE CONSENT ======= -->
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+    <p class="cookie-text">We use cookies to measure traffic with Google Analytics and improve the site. You can accept or decline.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost btn-sm" id="cookie-decline">Decline</button>
+      <button class="btn btn-primary btn-sm" id="cookie-accept">Accept</button>
+    </div>
+  </div>
+
+  <script src="js/promotions.js?v=20260920d"></script>
+  <script src="js/main.js?v=20260920d"></script>
+</body>
+</html>
