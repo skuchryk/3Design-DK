@@ -26,11 +26,11 @@
     } catch (e) {}
   </script>
 
-  <title>MultiExporter for 3ds Max | Batch FBX, OBJ, glTF &amp; MAX — 3Design DK</title>
-  <meta name="description" content="Batch export FBX, OBJ, glTF/GLB and MAX from 3ds Max. Per-model folders, reusable presets, existing LOD recognition and bundled glTF components. By 3Design DK.">
+  <title>MultiExporter for 3ds Max | Batch Export &amp; Import</title>
+  <meta name="description" content="Batch export and import FBX, OBJ, glTF/GLB and MAX in 3ds Max. Import files and folders, organize assets and reuse per-model export folders and presets.">
   <link rel="canonical" href="https://3designdk.com/multiexporter.html">
-  <meta property="og:title" content="MultiExporter — Batch export for 3ds Max">
-  <meta property="og:description" content="Set up your assets once. Export them again. FBX, OBJ, glTF/GLB and MAX with per-model folders and reusable presets.">
+  <meta property="og:title" content="MultiExporter | Batch export and import for 3ds Max">
+  <meta property="og:description" content="Batch export and import FBX, OBJ, glTF/GLB and MAX. Bring files and folders into 3ds Max, then reuse per-model export folders and presets.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://3designdk.com/multiexporter.html">
   <meta property="og:image" content="https://3designdk.com/assets/multiexporter/models-lods.png">
@@ -41,7 +41,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "MultiExporter",
-  "description": "Batch FBX, OBJ, glTF/GLB and MAX export for Autodesk 3ds Max with per-model folders and reusable presets.",
+  "description": "Batch export and import of FBX, OBJ, glTF/GLB and MAX for Autodesk 3ds Max, with file and folder import, per-model export folders and reusable presets.",
   "url": "https://3designdk.com/multiexporter.html",
   "applicationCategory": "DesignApplication",
   "operatingSystem": "Windows",
@@ -93,6 +93,7 @@
         <a href="index.html">HotspotUV</a>
         <a href="multiexporter.html" aria-current="page">MultiExporter</a>
         <a href="#features">Features</a>
+        <a href="#import">Batch import</a>
         <a href="#screenshots">Screenshots</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
@@ -113,10 +114,10 @@
         <div>
           <nav class="me-family-nav" aria-label="3Design DK plugins"><a href="index.html">HotspotUV</a><a href="multiexporter.html" aria-current="page">MultiExporter</a></nav>
           <div class="me-product-label"><img src="assets/multiexporter/thumbnail.png" width="58" height="58" alt=""><span>MultiExporter</span></div>
-          <p class="eyebrow">Batch export for Autodesk 3ds Max</p>
-          <h1>Set up once.<br><span class="gradient-text">Export again.</span></h1>
-          <p class="lead">Turn hierarchies or layers into a clear list of assets. Assign folders and reusable presets, then export the models you need to FBX, OBJ, glTF/GLB or MAX.</p>
-          <div class="hero-actions"><a class="btn btn-primary btn-lg" href="https://3designdk.gumroad.com/l/multiexporter" data-product="multiexporter" data-price="29">Get MultiExporter — from <span data-me-price>$29</span></a><a class="btn btn-ghost btn-lg" href="#screenshots">Explore the interface</a></div>
+          <p class="eyebrow">Batch export &amp; import for Autodesk 3ds Max</p>
+          <h1>Batch export.<br><span class="gradient-text">Batch import.</span></h1>
+          <p class="lead">Export models and import files or whole folders in FBX, OBJ, glTF/GLB and MAX. Organize assets by hierarchy or layer, then save each model’s export folder and preset in your scene for the next revision.</p>
+          <div class="hero-actions"><a class="btn btn-primary btn-lg" href="https://3designdk.gumroad.com/l/multiexporter" data-product="multiexporter" data-price="29">Get MultiExporter — from <span data-me-price>$29</span></a><a class="btn btn-ghost btn-lg" href="#import">Explore batch import</a></div>
           <ul class="hero-badges"><li>Bundled glTF components</li><li>Settings saved in your scene</li><li>Windows · 3ds Max</li></ul>
         </div>
         <aside class="me-launch" data-me-promo hidden aria-label="MultiExporter launch promotion">
@@ -134,20 +135,25 @@
       </figure>
     </div>
   </section>
-  <div class="strip"><div class="container strip-inner"><div class="stat"><strong>4 formats</strong><span>FBX · OBJ · glTF/GLB · MAX</span></div><div class="stat"><strong>Per-model setup</strong><span>Folders, presets and transforms</span></div><div class="stat"><strong>Existing LODs</strong><span>Recognized and exported separately</span></div><div class="stat"><strong>Repeatable exports</strong><span>Assignments stored in your scene</span></div></div></div>
+  <div class="strip"><div class="container strip-inner"><div class="stat"><strong>Export + import</strong><span>FBX · OBJ · glTF/GLB · MAX</span></div><div class="stat"><strong>Per-model setup</strong><span>Folders, presets and transforms</span></div><div class="stat"><strong>Existing LODs</strong><span>Recognized and exported separately</span></div><div class="stat"><strong>Repeatable exports</strong><span>Assignments stored in your scene</span></div></div></div>
   <section class="section section-alt" id="features"><div class="container">
-    <div class="section-head"><p class="eyebrow">From scene to deliverables</p><h2>Less repeated setup.<br>More control over each asset.</h2><p class="section-lead">Built for asset libraries, game environments and scenes with many separate models.</p></div>
+    <div class="section-head"><p class="eyebrow">Bring assets in. Get deliverables out.</p><h2>Less repeated setup.<br>More control over each asset.</h2><p class="section-lead">Built for asset libraries, game environments and scenes with many separate models.</p></div>
     <div class="feature-grid me-features">
-      <article class="card"><div class="card-icon" aria-hidden="true">01</div><h3>Batch export, your way</h3><p>Export selected models, checked models or everything currently listed. Each asset gets its own output file.</p></article>
+      <article class="card"><div class="card-icon" aria-hidden="true">01</div><h3>Batch export, your way</h3><p>Group assets by hierarchy or layer. Export selected models, checked models or everything listed, with a separate output file for each asset.</p></article>
       <article class="card"><div class="card-icon" aria-hidden="true">02</div><h3>Folders and presets per model</h3><p>Give every asset its own destination and settings. Change one model or several selected models together.</p></article>
-      <article class="card"><div class="card-icon" aria-hidden="true">03</div><h3>Hierarchy or layers</h3><p>Use a root object and its children, or organize an asset on a layer. Each mode keeps its own export assignments.</p></article>
+      <article class="card"><div class="card-icon" aria-hidden="true">03</div><h3>Batch import files and folders</h3><p>Drag in FBX, OBJ, glTF/GLB or MAX files and folders. Preview model and LOD names, then add assets organized as layers or hierarchies.</p></article>
       <article class="card"><div class="card-icon" aria-hidden="true">04</div><h3>Recognize your LODs</h3><p>Group names such as Building_LOD0 and Building_LOD1 under one model, then export each level separately. LOD meshes are recognized, not generated.</p></article>
       <article class="card"><div class="card-icon" aria-hidden="true">05</div><h3>Keep the transforms you need</h3><p>Choose which root position, rotation and scale to keep. Export temporarily stages the objects, then restores their scene state.</p></article>
       <article class="card"><div class="card-icon" aria-hidden="true">06</div><h3>Check before you export</h3><p>Catch missing folders, missing presets and conflicting output paths before writing a batch. Inspect warnings directly from the model list.</p></article>
     </div>
   </div></section>
-  <section class="section" id="how-it-works"><div class="container">
-    <div class="section-head"><p class="eyebrow">The workflow</p><h2>Three steps. Ready for the next revision.</h2></div>
+  <section class="section" id="import"><div class="container">
+    <div class="section-head"><p class="eyebrow">A batch importer, too</p><h2>Bring a whole folder into your scene.</h2><p class="section-lead">Import FBX, OBJ, glTF/GLB and MAX as new models. Preview the batch before importing and keep source folders and matching export presets for later.</p></div>
+    <ol class="me-steps"><li><span class="me-step-number">01 / ADD</span><h3>Drop files or folders</h3><p>Drag files and folders into MultiExporter, or use Import Files. Bring multiple assets into 3ds Max in one batch.</p></li><li><span class="me-step-number">02 / REVIEW</span><h3>Check model and LOD names</h3><p>Review the import preview. Existing model/LOD combinations are skipped. Imported files become layers or root hierarchies.</p></li><li><span class="me-step-number">03 / REUSE</span><h3>Keep the export setup</h3><p>Enable “Store the source folder and a matching preset” to keep imported models configured for a later export.</p></li></ol>
+    <p class="me-note"><strong>Save your scene first:</strong> import cannot be undone in 3ds Max. It adds new models and skips existing model/LOD combinations; it does not replace or update existing assets.</p>
+  </div></section>
+  <section class="section section-alt" id="how-it-works"><div class="container">
+    <div class="section-head"><p class="eyebrow">The export workflow</p><h2>Three steps. Ready for the next revision.</h2></div>
     <ol class="me-steps"><li><span class="me-step-number">01 / ORGANIZE</span><h3>Choose your assets</h3><p>Switch between hierarchy and layer grouping. Filter the list and inspect the models and existing LOD levels.</p></li><li><span class="me-step-number">02 / CONFIGURE</span><h3>Set folders and presets</h3><p>Assign an output folder, choose a format preset and decide which transforms to keep. Save the scene to retain the assignments.</p></li><li><span class="me-step-number">03 / EXPORT</span><h3>Write the files you need</h3><p>Export selected, checked or all listed models. Return to the same scene after an edit and reuse the setup.</p></li></ol>
   </div></section>
   <section class="section section-alt" id="screenshots"><div class="container">
@@ -167,11 +173,8 @@
     </div>
     <p class="me-note">glTF uses the included Khronos importer/exporter. No separate installation is required. Material support depends on the format; renderer-specific shaders and procedural maps may need conversion or baking. glTF tangent export is currently disabled.</p>
   </div></section>
-  <section class="section" id="import"><div class="container narrow">
-    <div class="section-head"><p class="eyebrow">Bring assets back in</p><h2>Batch import and keep a practical round trip.</h2><p class="section-lead">Import FBX, OBJ, glTF/GLB and MAX files as new models. Preview model and LOD names, skip combinations already in the scene and retain source folders and matching presets for later export.</p><p class="section-lead"><strong>Save your scene first:</strong> import cannot be undone in 3ds Max. It adds new models; it does not replace existing models.</p></div>
-  </div></section>
   <section class="section section-alt" id="pricing"><div class="container">
-    <div class="section-head"><p class="eyebrow">Get MultiExporter</p><h2>One-time purchase. Three license sizes.</h2><p class="section-sub">The same export features in every license. Choose the activation limit that fits your work.</p></div>
+    <div class="section-head"><p class="eyebrow">Get MultiExporter</p><h2>One-time purchase. Three license sizes.</h2><p class="section-sub">The same batch export and import features in every license. Choose the activation limit that fits your work.</p></div>
     <div class="tier-grid me-tier-grid">
       <article class="tier-card is-featured" data-license-card="individual">
         <h3 class="tier-name">Individual</h3>
@@ -197,20 +200,21 @@
     </div>
     <p class="price-limit tier-offer" data-me-promo hidden>EARLY ACCESS PRICE – 50% OFF UNTIL OCTOBER 20<br>All three licenses · applied automatically on Gumroad</p>
     <p class="tier-includes">Prices in USD. Taxes and local currency shown at checkout. Select Individual, Team or Studio on Gumroad.</p>
-    <div class="me-tier-inclusions"><h3>Included in every license</h3><ul class="pricing-list"><li>All FBX, OBJ, glTF/GLB and MAX export features</li><li>Bundled Khronos glTF components</li><li>Reusable and shareable export presets</li><li>Installer and uninstaller</li><li>Offline getting-started guide — press F1</li><li>Direct support from the developer</li></ul><p>Questions about team licensing? <a href="mailto:support@3designdk.com?subject=MultiExporter%20team%20licensing">support@3designdk.com</a></p></div>
+    <div class="me-tier-inclusions"><h3>Included in every license</h3><ul class="pricing-list"><li>Batch export and import: FBX, OBJ, glTF/GLB and MAX</li><li>Bundled Khronos glTF components</li><li>Reusable and shareable export presets</li><li>Installer and uninstaller</li><li>Offline getting-started guide — press F1</li><li>Direct support from the developer</li></ul><p>Questions about team licensing? <a href="mailto:support@3designdk.com?subject=MultiExporter%20team%20licensing">support@3designdk.com</a></p></div>
   </div></section>
   <section class="section" id="requirements"><div class="container me-install">
     <div><p class="eyebrow">Before you start</p><h2>Requirements</h2><ul><li>Windows with Autodesk 3ds Max.</li><li>Export workflows tested in <strong>3ds Max 2024, 2026 and 2027</strong>.</li><li>Internet access for license activation and periodic verification.</li><li>The interface and included documentation are in English.</li></ul><p>Other Max versions have not been confirmed in this test cycle. Contact support before buying for a different version.</p></div>
     <div><p class="eyebrow">Getting started</p><h2>Install and activate</h2><ol><li>Download and extract the complete ZIP from Gumroad.</li><li>Close all running copies of 3ds Max and run <code>INSTALL.cmd</code>.</li><li>Restart Max and open <strong>Multi Exporter</strong> from the main menu.</li><li>Enter the license key from your Gumroad receipt. Press <strong>F1</strong> for the guide.</li></ol><p>No separate Khronos download is needed. Updates preserve saved presets and license data.</p></div>
   </div></section>
   <section class="section section-alt" id="faq"><div class="container">
-    <div class="section-head"><p class="eyebrow">Questions, answered</p><h2>Before your first export</h2></div>
+    <div class="section-head"><p class="eyebrow">Questions, answered</p><h2>Before your first batch</h2></div>
     <div class="me-faq">
-      <details><summary>Do I need to install a separate glTF exporter?</summary><p>No. The download includes the Khronos glTF components used by MultiExporter. Install the complete package to export glTF and GLB.</p></details>
+      <details><summary>Do I need to install a separate glTF importer or exporter?</summary><p>No. The download includes the free, open-source Khronos glTF importer/exporter. MultiExporter adds batch workflows, asset organization and reusable per-model export settings around these components. Third-party notices are included in the download.</p></details>
+      <details><summary>Can I import a whole folder?</summary><p>Yes. Drop files or folders into MultiExporter and review the model and LOD names before importing. FBX, OBJ, glTF/GLB and MAX are supported. You can retain source folders and matching export presets for later export.</p></details>
       <details><summary>Does it generate LOD meshes?</summary><p>No. MultiExporter recognizes existing LOD naming, groups the levels and exports them as separate files. Create the LOD geometry before exporting.</p></details>
       <details><summary>Will every material look identical after export?</summary><p>Material compatibility depends on the format and receiving application. Renderer-specific shaders and procedural textures may need conversion or baking. Keep OBJ/MTL textures and external glTF assets together. glTF tangent export is currently disabled, and Standard material opacity can be lost during glTF conversion. Native MAX files still need their external textures and relevant renderer plugins.</p></details>
       <details><summary>Where are my export settings saved?</summary><p>Model folder and preset assignments are saved with the MAX scene. Preset definitions are stored separately; export and import them when sharing a setup with another artist.</p></details>
-      <details><summary>Which license should I choose?</summary><p><strong>Individual</strong> is for one artist, with up to 2 machine activations. <strong>Team</strong> is for one team, with up to 5 machine activations. <strong>Studio</strong> covers one studio with unlimited activations. Every tier includes the same export features.</p></details>
+      <details><summary>Which license should I choose?</summary><p><strong>Individual</strong> is for one artist, with up to 2 machine activations. <strong>Team</strong> is for one team, with up to 5 machine activations. <strong>Studio</strong> covers one studio with unlimited activations. Every tier includes the same batch export and import features.</p></details>
       <details><summary>Can I use one license in multiple Max versions?</summary><p>The activation limit belongs to your license tier, not to each Max version. Activation is shared by Max versions within the same Windows profile, so reopening Max or using another Max version there does not normally consume another activation. Separate Windows profiles or a rebuilt system may need an additional activation. Contact support to move an activation.</p></details>
       <details><summary>Does the plugin need to stay online?</summary><p>Internet is required for initial activation and periodic Gumroad license checks. Verified licenses are checked when opening the tool after 7 days. If Gumroad cannot be reached, access continues for up to 14 days from the last successful check.</p></details>
       <details><summary>Can I undo a batch import?</summary><p>Import cannot be undone in 3ds Max. Save your scene first. Import adds new model/LOD combinations and skips existing ones rather than replacing them.</p></details>
