@@ -1,7 +1,7 @@
 # MultiExporter — warianty licencji w Gumroad
 
 Ceny potwierdzone przez właściciela: Individual 29 USD, Team 99 USD, Studio 249 USD.
-Promocja: 50% na wszystkie warianty do końca 20.10.2026 czasu polskiego.
+Archiwalna promocja: 50% na wszystkie warianty zakończyła się 20.10.2026 czasu polskiego. Poniższe kroki rabatowe opisują historyczną konfigurację, nie polecenie ponownego uruchomienia promocji.
 
 | Nazwa wariantu | Cena regularna | Cena po rabacie 50% | Additional amount przy cenie bazowej 29 USD | Limit aktywacji |
 |---|---:|---:|---:|---|
@@ -41,3 +41,11 @@ For one studio. Unlimited activations within your studio. Includes all MultiExpo
 Handler MultiExportera rozpoznaje Individual, Team i Studio: 2, 5 i bez limitu aktywacji. Akceptuje również nazwy pokazane przez właściciela: `Team License (up to 5 seats)` i `Studio License (unlimited)`. Te warianty korzystają z tego samego produktu, Product ID i paczki. Ponowne uruchomienie Maxa lub innej jego wersji w tym samym profilu Windows nie powinno zużywać kolejnej aktywacji. Zmiana komputera/profilu może wymagać wsparcia.
 
 Strona zawiera wszystkie trzy warianty, ich ceny i automatyczne zakończenie promocji. Przy potwierdzonej cenie bazowej 29 USD dopłaty 70 i 220 USD ze zrzutu właściciela są prawidłowe: dają ceny końcowe 99 i 249 USD. Zrzut edytora nie potwierdza zapisania zmian ani zawartości pobieranej przez każdy wariant. Po zapisaniu należy sprawdzić po jednym testowym zakupie Team i Studio oraz nazwę wariantu zwracaną podczas aktywacji.
+
+## Opis produktu — aktualizacja 2026-10-29
+
+Pełny angielski opis: `F:\Multiexporter\docs\GUMROAD_COPY_EN.md`.
+Zawiera zasady pracy na dwóch komputerach oraz sekcję „Coming in the next update”
+o domyślnych ścieżkach absolutnych. Tę samą zapowiedź dodano do `multiexporter.html`.
+Nie przedstawiać tej funkcji jako już dostępnej, dopóki poprawiona paczka nie
+przejdzie testu w Maxie i nie zostanie udostępniona kupującym.
