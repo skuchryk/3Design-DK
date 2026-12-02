@@ -48,7 +48,7 @@
     "applicationCategory": "DesignApplication",
     "applicationSubCategory": "3D modeling plugin",
     "operatingSystem": "Windows 10, Windows 11",
-    "softwareVersion": "2.4.5",
+    "softwareVersion": "2.4.6",
     "softwareRequirements": "Autodesk 3ds Max 2022 to 2027",
     "image": "https://3designdk.com/assets/logo_hotspotuv_1024.png",
     "author": { "@type": "Person", "name": "Dawid Kucharyk" },
@@ -837,7 +837,7 @@
           <div>
             <h4>Requirements</h4>
             <ul>
-              <li>Autodesk 3ds Max 2022&ndash;2027 (developed and tested on 2024 and 2026)</li>
+              <li>Autodesk 3ds Max 2022&ndash;2027 (tested in 2024, 2026 and 2027)</li>
               <li>Windows 64-bit</li>
               <li>Uses the built-in Unwrap_UVW modifier</li>
               <li>Runs on Max's bundled Python 3, no extra installs</li>
@@ -848,10 +848,10 @@
             <p class="req-lead">Recommended, the <code>.mzp</code> installer (in your download):</p>
             <ol>
               <li>In 3ds Max: <strong>Scripting &rarr; Run Script&hellip;</strong> and pick the <code>HotspotUV_*.mzp</code> from your download</li>
-              <li>Confirm the dialog and HotspotUV installs and runs <strong>right away, no restart</strong></li>
+              <li>Complete the installation, then <strong>restart 3ds Max</strong> to load the installed version</li>
             </ol>
             <p class="req-note"><strong>Run Script is the only way to install from a .mzp.</strong> Dragging one onto a viewport does nothing: 3ds Max runs dropped <code>.ms</code> scripts but not <code>.mzp</code> archives, and it reports no error when it declines.</p>
-            <p class="req-note">Prefer not to script inside Max? Run the included <code>install.bat</code> and restart Max. To place the files by hand instead, the <code>.mzp</code> is an ordinary ZIP: rename it to <code>.zip</code>, open it, and copy the <code>HotspotUV</code> folder into <code>%PROGRAMDATA%\Autodesk\ApplicationPlugins\</code> (all users) or <code>%LOCALAPPDATA%\Autodesk\ApplicationPlugins\</code> (one user, no admin).</p>
+            <p class="req-note">Prefer not to script inside Max? Extract the entire main ZIP, run the included <code>install.bat</code> and restart Max. To place the files by hand instead, the <code>.mzp</code> is an ordinary ZIP: rename it to <code>.zip</code>, open it, and copy the <code>HotspotUV</code> folder into <code>%PROGRAMDATA%\Autodesk\ApplicationPlugins\</code> (all users) or <code>%LOCALAPPDATA%\Autodesk\ApplicationPlugins\</code> (one user, no admin).</p>
           </div>
         </div>
       </div>
@@ -868,7 +868,7 @@
       <div class="faq-list reveal">
         <details>
           <summary>Which versions of 3ds Max are supported?</summary>
-          <p>HotspotUV supports 3ds Max 2022&ndash;2027 on Windows 64-bit (developed and tested on 2024 and 2026). It uses Max's bundled Python 3 and PySide, so there is nothing extra to install.</p>
+          <p>HotspotUV supports 3ds Max 2022&ndash;2027 on Windows 64-bit (tested in 2024, 2026 and 2027). It uses Max's bundled Python 3 and PySide, so there is nothing extra to install.</p>
         </details>
         <details>
           <summary>Does it modify my geometry?</summary>
@@ -907,9 +907,38 @@
 
         <details class="release is-latest" open>
           <summary class="release-head">
+            <span class="release-version">v2.4.6</span>
+            <span class="release-date">3 Dec 2026</span>
+            <span class="release-badge">Latest</span>
+          </summary>
+          <div class="release-content">
+            <div class="rel-group">
+              <span class="rel-cat">Fixed</span>
+              <ul class="rel-list">
+                <li><strong>The right trim sheet for each material.</strong> On an object with multiple trim materials, the trimsheet JSON and texture preview now follow the Material ID of the polygons selected in Unwrap UVW. Switching from one material&rsquo;s polygons to another loads its matching sheet, including when Material IDs differ from slot numbers. Keep Unwrap active at the top of the stack and select one Material ID at a time. Mixed selections keep the current sheet and show a hint; unsaved trim edits are protected. Switching sheets leaves UVs and material assignments unchanged. Map each material separately.</li>
+                <li><strong>Complete downloads and verified updates.</strong> The main ZIP includes the plugin folder needed by the manual installer. ZIP and MZP installers share the same routine and verify new files before replacing the previous installation. Restart 3ds Max after installing or updating.</li>
+              </ul>
+            </div>
+            <div class="rel-group">
+              <span class="rel-cat">New</span>
+              <ul class="rel-list">
+                <li><strong>Support details in one place.</strong> Help &rsaquo; About HotspotUV shows the loaded version, installation location and Max/Python/Qt versions. Copy diagnostic info copies these details without license keys or scene data.</li>
+              </ul>
+            </div>
+            <div class="rel-group">
+              <span class="rel-cat">Also included</span>
+              <ul class="rel-list">
+                <li>Colour-map detection recognises BC, BaseColor, Diffuse and other common names. Customise the list in Settings &rsaquo; Color Map Names.</li>
+              </ul>
+            </div>
+            <p>Material ID switching tested with Mesh and Poly in 3ds Max 2024, 2026 and 2027, including mixed selections and unsaved-edit protection.</p>
+          </div>
+        </details>
+
+        <details class="release">
+          <summary class="release-head">
             <span class="release-version">v2.4.5</span>
             <span class="release-date">23 Aug 2026</span>
-            <span class="release-badge">Latest</span>
           </summary>
           <div class="release-content">
             <div class="rel-group">
